@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/xiaomi/whyred" remote="github" name="awawa42/android_device_xiaomi_whyred" />
+  <project path="device/xiaomi/sdm660-common" remote="github" name="awawa42/android_device_xiaomi_sdm660-common"  />
+  <project path="vendor/xiaomi/whyred" remote="github" name="awawa42/vendor_xiaomi_whyred" />
+  <project path="vendor/xiaomi/sdm660-common" remote="github" name="awawa42/vendor_xiaomi_sdm660-common" /> 
+  <project path="kernel/xiaomi/sdm660" remote="github" name="awawa42/android_kernel_xiaomi_sdm660" />
+  <project path="hardware/xiaomi" remote="github" name="LineageOS/android_hardware_xiaomi" />
+  <project path="prebuilts/kernels/whyred/" remote="github" name="awawa42/android_prebuilts_kernel_whyred" />
+</manifest>
